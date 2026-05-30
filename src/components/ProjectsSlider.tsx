@@ -29,7 +29,7 @@ const projects: Project[] = [
       "Histórico de pedidos e relatórios gerenciais",
     ],
     image: "/projects/masafy.png",
-    link: "https://mesafy-teal.vercel.app/",
+    link: "https://www.mesafy-app.com.br/",
     tags: ["Next.js", "Tailwind 4", "Shadcn/ui", "Prisma", "Framer Motion", "Vitest"],
     color: "from-orange-600/20",
   },
