@@ -8,7 +8,6 @@ const experiences = [
     company: "CSJ Sistemas",
     role: "Programador Junior",
     period: "Agosto de 2023 – O momento",
-    duration: "2 anos 8 meses",
     type: "Remoto",
     description:
       "Desenvolvimento de novos aplicativos em React e React Native. Backend com C# (.NET Core). Implementação de melhorias e evoluções em sistemas corporativos existentes.",
@@ -39,7 +38,8 @@ const experiences = [
   },
 ];
 
-export default function Experience() {
+/** `currentDuration` vem do servidor, calculado pela data de início do cargo atual. */
+export default function Experience({ currentDuration }: { currentDuration: string }) {
   return (
     <section id="experiencia" className="bg-surface overflow-hidden py-8 md:py-12">
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
@@ -100,7 +100,7 @@ export default function Experience() {
                       <span>{exp.type}</span>
                     </div>
                     <div className="font-label text-on-surface-variant text-[11px] font-bold tracking-widest uppercase">
-                      {exp.duration}
+                      {exp.isCurrent ? currentDuration : exp.duration}
                     </div>
                   </div>
                 </div>

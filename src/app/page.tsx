@@ -5,7 +5,11 @@ import ProjectsSlider from "@/components/ProjectsSlider";
 import About from "@/components/About";
 import Experience from "@/components/Experience";
 import Education from "@/components/Education";
+import { durationSince } from "@/lib/duration";
 import { Sparkles, Code, Globe, Zap } from "lucide-react";
+
+// Refaz a página uma vez por dia, para o tempo de experiência seguir em dia.
+export const revalidate = 86400;
 
 export default function Home() {
   return (
@@ -30,7 +34,7 @@ export default function Home() {
 
       <Services />
 
-      <Experience />
+      <Experience currentDuration={durationSince("2023-08")} />
 
       <Education />
 
