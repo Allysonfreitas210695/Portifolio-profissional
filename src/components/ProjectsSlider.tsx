@@ -18,6 +18,22 @@ type Project = {
 
 const projects: Project[] = [
   {
+    id: 6,
+    title: "Toda Bela",
+    description:
+      "Agendamento online para salões e profissionais da beleza: a profissional monta sua página com serviços, equipe e horários, e a cliente reserva sozinha, remarca e acompanha tudo pela conta dela.",
+    features: [
+      "Reserva online por serviço, profissional e horário livre",
+      "Horários sincronizados com o Google Calendar",
+      "Confirmações e lembretes automáticos por e-mail",
+      "Financeiro, comissões, pacotes e cartão fidelidade",
+    ],
+    image: "/projects/toda_bela.png",
+    link: "https://todabelaagenda.com.br/",
+    tags: ["Next.js", "Prisma", "PostgreSQL", "TypeScript", "Tailwind", "Better Auth", "Google Calendar", "SES", "S3", "Vitest"],
+    color: "from-pink-500/20",
+  },
+  {
     id: 0,
     title: "Mesafy",
     description:
